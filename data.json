@@ -7,7 +7,7 @@
     "scadenza_b": "Nessuna"
   },
   "meta": {
-    "aggiornamento": "2026-12-25 12:41"
+    "aggiornamento": "2026-12-26 11:58"
   },
   "storico": [
     {
@@ -6926,6 +6926,43 @@
           "ebitda": 0.0566,
           "iva": 0.3239,
           "prezzo_equo": 1.796
+        }
+      }
+    },
+    {
+      "data": "2026-12-26",
+      "brent": 90.8,
+      "cambio": 1.0675,
+      "diesel": {
+        "mimit": 2.128,
+        "eni": 0.0,
+        "bianche": 0.0,
+        "arturo": 1.799,
+        "mancia": 0.329,
+        "breakdown": {
+          "materia_prima": 0.535,
+          "raffinazione": 0.08,
+          "distribuzione": 0.13,
+          "accisa": 0.6729,
+          "ebitda": 0.0567,
+          "iva": 0.3244,
+          "prezzo_equo": 1.799
+        }
+      },
+      "benzina": {
+        "mimit": 1.87,
+        "eni": 0.0,
+        "bianche": 0.0,
+        "arturo": 1.799,
+        "mancia": 0.071,
+        "breakdown": {
+          "materia_prima": 0.535,
+          "raffinazione": 0.08,
+          "distribuzione": 0.13,
+          "accisa": 0.6729,
+          "ebitda": 0.0567,
+          "iva": 0.3244,
+          "prezzo_equo": 1.799
         }
       }
     }
